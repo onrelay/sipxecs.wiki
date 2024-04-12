@@ -1,4 +1,4 @@
-# Welcome to the sipXecs Project!
+# Welcome to the sipXecs Wiki!
 
 sipXecs, aka sipXcom, is an advanced open soure IP based enterprise communication system originally developed by PingTel in the early 2000s. It has since then been developed and sponsored by a chain of commercial organizations such as Avaya, Nortel, eZuce and CoreDial. 
 
