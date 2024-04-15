@@ -1,6 +1,6 @@
 # Welcome to sipXecs!
 
-The sipXcom Documentation can be found <a target="_blank" href="https://onrelay.github.io/sipxecs">here</a>. 
+The sipXcom documentation can be found <a target="_blank" href="https://onrelay.github.io/sipxecs">here</a>. 
 
 Documentation shortcuts:
 
