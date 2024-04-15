@@ -11,3 +11,5 @@ Documentation shortcuts:
 
 - <a target="_blank" href="https://onrelay.github.io/sipxecs/monitoring.html">Monitoring</a>
 
+- <a target="_blank" href="https://onrelay.github.io/sipxecs/history.html">History</a>
+
