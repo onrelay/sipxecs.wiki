@@ -7,3 +7,7 @@ Documentation shortcuts:
 
 - <a target="_blank" href="https://onrelay.github.io/sipxecs/features.html">Features</a>
 
+- <a target="_blank" href="https://onrelay.github.io/sipxecs/troubleshooting.html">Troubleshooting</a>
+
+- <a target="_blank" href="https://onrelay.github.io/sipxecs/monitoring.html">Monitoring</a>
+
