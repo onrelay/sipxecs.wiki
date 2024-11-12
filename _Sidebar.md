@@ -9,6 +9,8 @@ Documentation shortcuts:
 
 - <a target="_blank" href="https://onrelay.github.io/sipxecs/building.html">Building</a>
 
+- <a target="_blank" href="https://onrelay.github.io/sipxecs/security.html">Security</a>
+
 - <a target="_blank" href="https://onrelay.github.io/sipxecs/troubleshooting.html">Troubleshooting</a>
 
 - <a target="_blank" href="https://onrelay.github.io/sipxecs/monitoring.html">Monitoring</a>
