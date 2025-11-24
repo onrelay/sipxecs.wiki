@@ -1,9 +1,9 @@
 
 Documentation shortcuts:
 
-- <a target="_blank" href="https://onrelay.github.io/sipxecs/installing.html">Installing</a>
-
 - <a target="_blank" href="https://onrelay.github.io/sipxecs/environment.html">Environment</a>
+
+- <a target="_blank" href="https://onrelay.github.io/sipxecs/installing.html">Installing</a>
 
 - <a target="_blank" href="https://onrelay.github.io/sipxecs/building.html">Building</a>
 
